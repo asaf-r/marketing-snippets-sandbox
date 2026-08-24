@@ -1,0 +1,10 @@
+{
+  "label": "Sandbox",
+  "include": [
+    { "path": "css/test-head-inline.css", "enabled": true, "position": "head", "render": "inline" },
+    { "path": "css/test-footer-file.css", "enabled": true, "position": "footer", "render": "file" },
+    { "path": "js/test-head-file.js", "enabled": true, "position": "head", "render": "file" },
+    { "path": "js/test-footer-inline.js", "enabled": true, "position": "footer", "render": "inline" },
+    { "path": "js/test-widget.js", "enabled": true, "position": "shortcode" }
+  ]
+}
